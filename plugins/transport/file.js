@@ -410,7 +410,7 @@ const getQQVoiceFormat = (name) => {
         return 'amr';
     } else {
         return '';
-    };
+    }
 };
 const getQQPhotoPath = (name) => handlers.get('QQ').image(name).then((path) => Promise.resolve({ path: path }));
 const getQQVoicePath = (name) => handlers.get('QQ').record(name, getQQVoiceFormat(name)).then((path) => Promise.resolve({ path: path }));
